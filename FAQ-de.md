@@ -121,4 +121,3 @@ Ja, einschließlich Netzwerkaktivierung. Hauptwebsite und Unterwebsites führen 
 ### Was passiert bei Deaktivierung oder Deinstallation?
 
 Deaktivierung erhält Daten. Deinstallation entfernt eigene temporäre Daten und Aufgaben; dauerhafte Statistiken und Einstellungen bleiben standardmäßig erhalten. Nur die ausdrücklich aktivierte Löschoption entfernt die dauerhaften TabulaMea-Daten der betreffenden Website. Fremde Plugin-Daten werden nicht gelöscht.
-

@@ -121,4 +121,3 @@ Yes, including network activation. The main site and subsites keep separate stat
 ### What happens on deactivation or uninstall?
 
 Deactivation preserves data. Uninstall removes plugin-owned temporary data and tasks; permanent statistics and settings remain by default. Only the explicit deletion option removes the relevant website’s permanent TabulaMea data. Other plugins’ data is never deleted.
-
